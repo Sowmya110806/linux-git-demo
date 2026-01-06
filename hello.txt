@@ -1,0 +1,9 @@
+Hello Git from Linux
+
+This is my first Git file.
+Created using nano editor.
+Pushed to GitHub from Linux terminal.
+
+Name: Sowmya
+Purpose: Learning Git and GitHub
+
